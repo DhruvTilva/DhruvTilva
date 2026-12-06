@@ -20,7 +20,7 @@
 <br>
 
 <h3>⚡ Live Updates (Realtime Updated) &nbsp;<img src="https://img.shields.io/badge/Auto--Updated-Daily-brightgreen?style=flat-square&logo=github-actions"/></h3><p>
-📰 <b>Tech News:</b> <!--NEWS_TITLE-->Live coverage: SpaceX to launch intelligence-gathering satellites for the NRO
+📰 <b>Tech News:</b> <!--NEWS_TITLE-->What’s Happening in Space Policy December 6-12, 2026
 </p>
 
 <p>
@@ -28,7 +28,7 @@
 </p>
 
 <p>
-🔥 <b>Trending Repo Today:</b> <!--TREND_REPO_NAME-->infisical &nbsp;⭐ <!--TREND_REPO_STARS-->513 stars today
+🔥 <b>Trending Repo Today:</b> <!--TREND_REPO_NAME-->Strata &nbsp;⭐ <!--TREND_REPO_STARS-->1,171 stars today
 </p>
 <br>
 
