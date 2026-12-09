@@ -20,15 +20,15 @@
 <br>
 
 <h3>⚡ Live Updates (Realtime Updated) &nbsp;<img src="https://img.shields.io/badge/Auto--Updated-Daily-brightgreen?style=flat-square&logo=github-actions"/></h3><p>
-📰 <b>Tech News:</b> <!--NEWS_TITLE-->NASA unveils breathtaking first images from the Nancy Grace Roman Space Telescope
+📰 <b>Tech News:</b> <!--NEWS_TITLE-->HASC Releases Final FY2027 NDAA
 </p>
 
 <p>
-🤖 <b>AI Pulse:</b> <!--AI_LINE-->AI adoption growing fast
+🤖 <b>AI Pulse:</b> <!--AI_LINE-->LLMs evolving rapidly
 </p>
 
 <p>
-🔥 <b>Trending Repo Today:</b> <!--TREND_REPO_NAME-->icm-architect &nbsp;⭐ <!--TREND_REPO_STARS-->1,293 stars today
+🔥 <b>Trending Repo Today:</b> <!--TREND_REPO_NAME-->chrome-devtools-mcp &nbsp;⭐ <!--TREND_REPO_STARS-->398 stars today
 </p>
 <br>
 
