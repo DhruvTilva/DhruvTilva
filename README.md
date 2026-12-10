@@ -20,15 +20,15 @@
 <br>
 
 <h3>⚡ Live Updates (Realtime Updated) &nbsp;<img src="https://img.shields.io/badge/Auto--Updated-Daily-brightgreen?style=flat-square&logo=github-actions"/></h3><p>
-📰 <b>Tech News:</b> <!--NEWS_TITLE-->HASC Releases Final FY2027 NDAA
+📰 <b>Tech News:</b> <!--NEWS_TITLE-->ESA to Redesign Space Rider Recovery System Following Failed Drop Test
 </p>
 
 <p>
-🤖 <b>AI Pulse:</b> <!--AI_LINE-->LLMs evolving rapidly
+🤖 <b>AI Pulse:</b> <!--AI_LINE-->Claude improving reasoning
 </p>
 
 <p>
-🔥 <b>Trending Repo Today:</b> <!--TREND_REPO_NAME-->chrome-devtools-mcp &nbsp;⭐ <!--TREND_REPO_STARS-->398 stars today
+🔥 <b>Trending Repo Today:</b> <!--TREND_REPO_NAME-->magnitude &nbsp;⭐ <!--TREND_REPO_STARS-->1,598 stars today
 </p>
 <br>
 
