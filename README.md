@@ -20,7 +20,7 @@
 <br>
 
 <h3>⚡ Live Updates (Realtime Updated) &nbsp;<img src="https://img.shields.io/badge/Auto--Updated-Daily-brightgreen?style=flat-square&logo=github-actions"/></h3><p>
-📰 <b>Tech News:</b> <!--NEWS_TITLE-->ESA to Redesign Space Rider Recovery System Following Failed Drop Test
+📰 <b>Tech News:</b> <!--NEWS_TITLE-->Leonardo to Boost Stake in Italian Rocket Builder Avio From 18% to Nearly 30%
 </p>
 
 <p>
@@ -28,7 +28,7 @@
 </p>
 
 <p>
-🔥 <b>Trending Repo Today:</b> <!--TREND_REPO_NAME-->magnitude &nbsp;⭐ <!--TREND_REPO_STARS-->1,598 stars today
+🔥 <b>Trending Repo Today:</b> <!--TREND_REPO_NAME-->LangBot &nbsp;⭐ <!--TREND_REPO_STARS-->832 stars today
 </p>
 <br>
 
