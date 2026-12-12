@@ -20,15 +20,15 @@
 <br>
 
 <h3>⚡ Live Updates (Realtime Updated) &nbsp;<img src="https://img.shields.io/badge/Auto--Updated-Daily-brightgreen?style=flat-square&logo=github-actions"/></h3><p>
-📰 <b>Tech News:</b> <!--NEWS_TITLE-->Leonardo to Boost Stake in Italian Rocket Builder Avio From 18% to Nearly 30%
+📰 <b>Tech News:</b> <!--NEWS_TITLE-->ESA Confirms First Themis Flight Test Will Not Take Place in 2026
 </p>
 
 <p>
-🤖 <b>AI Pulse:</b> <!--AI_LINE-->Claude improving reasoning
+🤖 <b>AI Pulse:</b> <!--AI_LINE-->New OpenAI model launched
 </p>
 
 <p>
-🔥 <b>Trending Repo Today:</b> <!--TREND_REPO_NAME-->LangBot &nbsp;⭐ <!--TREND_REPO_STARS-->832 stars today
+🔥 <b>Trending Repo Today:</b> <!--TREND_REPO_NAME-->context-mode &nbsp;⭐ <!--TREND_REPO_STARS-->468 stars today
 </p>
 <br>
 
