@@ -20,7 +20,7 @@
 <br>
 
 <h3>⚡ Live Updates (Realtime Updated) &nbsp;<img src="https://img.shields.io/badge/Auto--Updated-Daily-brightgreen?style=flat-square&logo=github-actions"/></h3><p>
-📰 <b>Tech News:</b> <!--NEWS_TITLE-->ESA Confirms First Themis Flight Test Will Not Take Place in 2026
+📰 <b>Tech News:</b> <!--NEWS_TITLE-->APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes
 </p>
 
 <p>
@@ -28,7 +28,7 @@
 </p>
 
 <p>
-🔥 <b>Trending Repo Today:</b> <!--TREND_REPO_NAME-->context-mode &nbsp;⭐ <!--TREND_REPO_STARS-->468 stars today
+🔥 <b>Trending Repo Today:</b> <!--TREND_REPO_NAME-->context-mode &nbsp;⭐ <!--TREND_REPO_STARS-->1,274 stars today
 </p>
 <br>
 
