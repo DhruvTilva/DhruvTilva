@@ -20,15 +20,15 @@
 <br>
 
 <h3>⚡ Live Updates (Realtime Updated) &nbsp;<img src="https://img.shields.io/badge/Auto--Updated-Daily-brightgreen?style=flat-square&logo=github-actions"/></h3><p>
-📰 <b>Tech News:</b> <!--NEWS_TITLE-->Starship Flight 16 Lifts Off, Booster Returns for a Catch
+📰 <b>Tech News:</b> <!--NEWS_TITLE-->NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module
 </p>
 
 <p>
-🤖 <b>AI Pulse:</b> <!--AI_LINE-->Gemini expanding capabilities
+🤖 <b>AI Pulse:</b> <!--AI_LINE-->AI adoption growing fast
 </p>
 
 <p>
-🔥 <b>Trending Repo Today:</b> <!--TREND_REPO_NAME-->cinetic &nbsp;⭐ <!--TREND_REPO_STARS-->1,919 stars today
+🔥 <b>Trending Repo Today:</b> <!--TREND_REPO_NAME-->NOCA &nbsp;⭐ <!--TREND_REPO_STARS-->2,494 stars today
 </p>
 <br>
 
