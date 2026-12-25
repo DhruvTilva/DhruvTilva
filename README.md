@@ -20,15 +20,15 @@
 <br>
 
 <h3>⚡ Live Updates (Realtime Updated) &nbsp;<img src="https://img.shields.io/badge/Auto--Updated-Daily-brightgreen?style=flat-square&logo=github-actions"/></h3><p>
-📰 <b>Tech News:</b> <!--NEWS_TITLE-->NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lun
+📰 <b>Tech News:</b> <!--NEWS_TITLE-->APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel
 </p>
 
 <p>
-🤖 <b>AI Pulse:</b> <!--AI_LINE-->LLMs evolving rapidly
+🤖 <b>AI Pulse:</b> <!--AI_LINE-->New OpenAI model launched
 </p>
 
 <p>
-🔥 <b>Trending Repo Today:</b> <!--TREND_REPO_NAME-->ui-ux-pro-max-skill &nbsp;⭐ <!--TREND_REPO_STARS-->1,267 stars today
+🔥 <b>Trending Repo Today:</b> <!--TREND_REPO_NAME-->Horizon &nbsp;⭐ <!--TREND_REPO_STARS-->1,026 stars today
 </p>
 <br>
 
