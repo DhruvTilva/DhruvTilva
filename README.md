@@ -20,15 +20,15 @@
 <br>
 
 <h3>⚡ Live Updates (Realtime Updated) &nbsp;<img src="https://img.shields.io/badge/Auto--Updated-Daily-brightgreen?style=flat-square&logo=github-actions"/></h3><p>
-📰 <b>Tech News:</b> <!--NEWS_TITLE-->APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel
+📰 <b>Tech News:</b> <!--NEWS_TITLE-->Live coverage: Falcon 9 to launch 27 Starlink satellites from the West Coast after delays
 </p>
 
 <p>
-🤖 <b>AI Pulse:</b> <!--AI_LINE-->New OpenAI model launched
+🤖 <b>AI Pulse:</b> <!--AI_LINE-->LLMs evolving rapidly
 </p>
 
 <p>
-🔥 <b>Trending Repo Today:</b> <!--TREND_REPO_NAME-->Horizon &nbsp;⭐ <!--TREND_REPO_STARS-->1,026 stars today
+🔥 <b>Trending Repo Today:</b> <!--TREND_REPO_NAME-->Horizon &nbsp;⭐ <!--TREND_REPO_STARS-->1,295 stars today
 </p>
 <br>
 
