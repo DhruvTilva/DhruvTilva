@@ -20,15 +20,15 @@
 <br>
 
 <h3>⚡ Live Updates (Realtime Updated) &nbsp;<img src="https://img.shields.io/badge/Auto--Updated-Daily-brightgreen?style=flat-square&logo=github-actions"/></h3><p>
-📰 <b>Tech News:</b> <!--NEWS_TITLE-->2026 NASA Engineering <!--NEWS_TITLE-->Successful spacewalk complete; replacement coolant pump up and running Safety Center Honor Awards
+📰 <b>Tech News:</b> <!--NEWS_TITLE-->Experiments, Dragon relocation, and repair EVAs keep Expedition 75 busy in December<!--NEWS_TITLE-->Experiments, Dragon relocation, and repair EVAs keep Expedition 75 busy in December
 </p>
 
 <p>
-🤖 <b>AI Pulse:</b> <!--AI_LINE-->Claude improving reasoning
+🤖 <b>AI Pulse:</b> <!--AI_LINE-->Gemini expanding capabilities
 </p>
 
 <p>
-🔥 <b>Trending Repo Today:</b> <!--TREND_REPO_NAME-->plugins &nbsp;⭐ <!--TREND_REPO_STARS-->2,631 stars today
+🔥 <b>Trending Repo Today:</b> <!--TREND_REPO_NAME-->agent-sprite-forge &nbsp;⭐ <!--TREND_REPO_STARS-->1,251 stars today
 </p>
 <br>
 
