@@ -20,15 +20,15 @@
 <br>
 
 <h3>⚡ Live Updates (Realtime Updated) &nbsp;<img src="https://img.shields.io/badge/Auto--Updated-Daily-brightgreen?style=flat-square&logo=github-actions"/></h3><p>
-📰 <b>Tech News:</b> <!--NEWS_TITLE-->Experiments, Dragon relocation, and repair EVAs keep Expedition 75 busy in December<!--NEWS_TITLE-->Experiments, Dragon relocation, and repair EVAs keep Expedition 75 busy in December
+📰 <b>Tech News:</b> <!--NEWS_TITLE-->Italian Regulator Resumes Review of ICEYE’s €2 Billion Avio Takeover Bid<!--NEWS_TITLE-->Italian Regulator Resumes Review of ICEYE’s €2 Billion Avio Takeover Bid
 </p>
 
 <p>
-🤖 <b>AI Pulse:</b> <!--AI_LINE-->Gemini expanding capabilities
+🤖 <b>AI Pulse:</b> <!--AI_LINE-->AI adoption growing fast
 </p>
 
 <p>
-🔥 <b>Trending Repo Today:</b> <!--TREND_REPO_NAME-->agent-sprite-forge &nbsp;⭐ <!--TREND_REPO_STARS-->1,251 stars today
+🔥 <b>Trending Repo Today:</b> <!--TREND_REPO_NAME-->nv-uefi-unlocker &nbsp;⭐ <!--TREND_REPO_STARS-->1,568 stars today
 </p>
 <br>
 
